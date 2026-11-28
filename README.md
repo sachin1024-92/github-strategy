@@ -1,6 +1,6 @@
 # GitHub Growth & Monetization Strategy — Phase 3 (November 2026)
 
-**For Sachin Majhee** — Ph.D. Scholar (IIITDM Jabalpur) | EEE Engineer | Android + Flutter builder | Success Tips
+**For Sachin** — Ph.D. Scholar (IIITDM Jabalpur) | EEE Engineer | Android + Flutter builder | Success Tips
 
 Phase 1–2 built the profile, Sponsors, and a pile of repos.  
 Phase 3 is about **shipping what Claude already built**, not starting more README-only ideas.
